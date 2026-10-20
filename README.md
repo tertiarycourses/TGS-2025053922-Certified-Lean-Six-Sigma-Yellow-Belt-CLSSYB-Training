@@ -16,7 +16,7 @@
 
 ---
 
-## About This Course
+## About the course
 
 This is the official courseware repository for the WSQ **Certified Lean Six Sigma Yellow Belt (CLSSYB) Training** (TGS-2025053922), delivered by [Tertiary Infotech Academy Pte Ltd](https://www.tertiarycourses.com.sg/).
 
@@ -24,7 +24,7 @@ The course follows the **DMAIC roadmap** end to end — Define, Measure, Analyze
 
 It is written for people who support improvement work rather than lead it — analysts, executives, engineers, supervisors and team leads who want to read process data properly, find a root cause and make a change that holds.
 
-## Learning Outcomes
+## Learning outcomes
 
 | # | On completion, you will be able to |
 |---|------------------------------------|
@@ -34,6 +34,15 @@ It is written for people who support improvement work rather than lead it — an
 | **LO4** | Collect and analyse process data using check sheets, Pareto charts, run charts and basic metrics. |
 | **LO5** | Identify root causes using 5 Whys, Fishbone analysis and evidence-based prioritisation. |
 | **LO6** | Recommend improvement and control actions to sustain gains, and prepare for certification. |
+
+## Topics covered
+
+1. Six Sigma foundations — value, waste, defects and variation
+2. Define — project charter, VOC/CTQ, SIPOC and scope
+3. Measure — data collection, Pareto and run charts, DPMO and sigma level
+4. Analyze — 5 Whys, Fishbone and evidence-based root-cause prioritisation
+5. Improve — selecting and piloting countermeasures
+6. Control — 5S, control plans and sustaining the gain
 
 ## The Activity Data Set
 
@@ -64,7 +73,11 @@ These are the same figures as the Case Study assessment, so activity work double
 | **Activity Index** | [activities/README.md](activities/README.md) |
 | **Tools and Templates** | [activities/tools.md](activities/tools.md) |
 
-> **Note:** assessment papers, answer keys and trainer-only materials are intentionally not published in this repository.
+The slide deck includes the "Login to LMS and Download Course Material" slide showing the current lms-tms.tertiaryinfotech.com sign-in page.
+
+## Distribution boundary
+
+The slide deck, Learner Guide, Lesson Plan and activities are published in this repository. Assessment papers, answer keys, the Facilitator Guide, the Assessment Plan, source references and credentials are trainer-only and are intentionally not published; they are distributed through the approved Google Drive / LMS workflow.
 
 ---
 
@@ -177,7 +190,7 @@ All artifacts are generated from `course_data.py` + `data_domainN.py`, so the de
 
 ### Funding
 
-This is a **WSQ / SkillsFuture-funded** course. Singapore Citizens, PRs and eligible companies can claim course-fee funding, and SkillsFuture Credit may be used to offset the fee. Current fees, funding tiers and upcoming dates are on the [course registration page](https://www.tertiarycourses.com.sg/wsq-certified-lean-six-sigma-yellow-belt-clssyb-training.html).
+This is a **WSQ / SkillsFuture-funded** course with **up to 70% course fee funding** (50% baseline for SG/PR aged 21+; 70% for Singapore Citizens aged 40+ under MCES and SME-sponsored staff). Eligibility and terms apply, and SkillsFuture Credit may be used to offset the fee. Current fees, funding tiers and upcoming dates are on the [course registration page](https://www.tertiarycourses.com.sg/wsq-certified-lean-six-sigma-yellow-belt-clssyb-training.html).
 
 A minimum of 75% attendance is required to be eligible for assessment and funding.
 
